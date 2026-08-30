@@ -1,5 +1,6 @@
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import AnnouncementBar from './components/layout/AnnouncementBar.jsx'
 import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
@@ -59,6 +60,7 @@ export default function App() {
 
       <Footer />
       <MobileNav />
+      <Analytics />
     </div>
   )
 }
